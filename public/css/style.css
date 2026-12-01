@@ -1,0 +1,773 @@
+/*
+=====================================================
+CAT WORLD｜喵星人研究所 - 自訂樣式表
+=====================================================
+配色說明：
+- 奶油白背景 #F7F0E4
+- 活力橘 #E99A45
+- 深咖啡文字 #49352B
+- 白色 #FFFFFF
+=====================================================
+*/
+
+/* ======================
+   全域設定 (Global Reset)
+   ====================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, "Microsoft JhengHei", "微軟正黑體", sans-serif;
+    background-color: #F7F0E4;
+    color: #49352B;
+    line-height: 1.6;
+}
+
+/* ======================
+   導覽列 (Navbar)
+   ====================== */
+.navbar {
+    background-color: #F7F0E4 !important;
+    box-shadow: 0 2px 10px rgba(73, 53, 43, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: #49352B !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #E99A45 !important;
+    background-color: rgba(233, 154, 69, 0.1);
+}
+
+/* 手機版選單按鈕樣式 */
+.navbar-toggler {
+    border: none;
+    padding: 0.5rem;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(73, 53, 43, 1)' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* 導覽列高度設定 */
+.navbar {
+    height: 70px;
+}
+
+/* ======================
+   主視覺區域 (Hero Section)
+   ====================== */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 70px; /* 避免被固定導覽列遮擋 */
+    padding-bottom: 3rem;
+}
+
+/* 左側內容區 */
+.hero-content {
+    padding-right: 2rem;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.hero-content h1 .text-accent {
+    color: #E99A45;
+}
+
+.hero-content h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.hero-content .lead {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #6B5444;
+}
+
+/* 按鈕樣式 */
+.btn-primary {
+    background-color: #E99A45;
+    border: none;
+    border-radius: 50px;
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(233, 154, 69, 0.4);
+}
+
+.btn-primary:hover {
+    background-color: #D48536;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(233, 154, 69, 0.6);
+}
+
+/* 右側圖片區 */
+.hero-image {
+    padding-left: 2rem;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 24px;
+    box-shadow: 0 10px 40px rgba(73, 53, 43, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.02);
+}
+
+/* ======================
+   響應式設計 (Responsive)
+   ====================== */
+
+/* 平板裝置 (min-width: 992px) */
+@media (min-width: 992px) {
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-image img {
+        max-height: 500px;
+        object-fit: cover;
+    }
+}
+
+/* 手機裝置 (max-width: 991px) */
+@media (max-width: 991px) {
+    html {
+        font-size: 90%; /* 調整基礎字體大小 */
+    }
+    
+    .hero-section {
+        min-height: auto;
+        padding-top: 80px;
+        padding-bottom: 2rem;
+    }
+    
+    .hero-content {
+        padding-right: 0;
+        margin-bottom: 2rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    
+    .hero-content .lead {
+        font-size: 1.1rem;
+    }
+    
+    .hero-image {
+        padding-left: 0;
+        margin-top: 2rem;
+    }
+    
+    .hero-image img {
+        max-height: 400px;
+    }
+}
+
+/* 小型裝置 (max-width: 576px) */
+@media (max-width: 576px) {
+    html {
+        font-size: 85%;
+    }
+    
+    .navbar-collapse {
+        background-color: #F7F0E4;
+        border-radius: 10px;
+        margin-top: 1rem;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+    
+    .navbar-nav {
+        padding: 1rem;
+    }
+    
+    .nav-link {
+        padding: 0.75rem 0.5rem;
+        font-size: 0.95rem;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 1.75rem;
+    }
+    
+    .hero-content .lead {
+        font-size: 1rem;
+    }
+    
+    .btn-primary {
+        width: 100%;
+        text-align: center;
+        padding: 0.9rem 2rem;
+    }
+    
+    .hero-image img {
+        max-height: 300px;
+    }
+}
+
+/* ======================
+   輔助類別
+   ====================== */
+.text-accent {
+    color: #E99A45;
+}
+
+/* 漸變文字效果（可選） */
+.gradient-text {
+    background: linear-gradient(135deg, #E99A45 0%, #D48536 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* 卡片陰影（為未來內容預留） */
+.shadow-soft {
+    box-shadow: 0 4px 20px rgba(73, 53, 43, 0.08);
+}
+
+/* 圓角邊框 */
+.rounded-custom {
+    border-radius: 16px;
+}
+
+/* 字體加粗 */
+.fw-bold-custom {
+    font-weight: 700 !important;
+}
+
+/* 文字行距 */
+.lead {
+    font-size: 1.25rem;
+    line-height: 1.7;
+}
+/* 修正品牌 Logo 顏色 */
+.navbar-brand,
+.navbar-brand:hover {
+    color: #49352B;
+}
+
+/* 修正導覽列固定高度問題 */
+.navbar {
+    height: auto;
+    min-height: 70px;
+}
+
+/* 提高按鈕文字辨識度 */
+.btn-primary {
+    color: #49352B;
+}
+
+.btn-primary:hover {
+    color: #49352B;
+}
+
+/* 修正手機及平板版展開選單 */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: #F7F0E4;
+        padding: 1rem;
+        border-radius: 12px;
+    }
+}
+
+/* 修正圖片比例 */
+.hero-image img {
+    object-fit: cover;
+}
+/* 手機版首頁排版優化 */
+@media (max-width: 576px) {
+
+    /* 增加左右留白及上方間距 */
+    .hero-section {
+        padding-top: 105px;
+        padding-bottom: 40px;
+    }
+
+    .hero-section .container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    /* 調整英文標題 */
+    .hero-content h1 {
+        font-size: 2.4rem;
+        line-height: 1.15;
+    }
+
+    /* 讓 CAT WORLD 獨立成一行 */
+    .hero-content .text-accent {
+        display: block;
+    }
+
+    /* 調整內文大小 */
+    .hero-content .lead {
+        font-size: 1.15rem;
+    }
+
+    /* 減少圖片與按鈕之間的空白 */
+    .hero-content {
+        margin-bottom: 0;
+    }
+
+    .hero-image {
+        margin-top: 24px;
+    }
+
+    /* 保留完整照片，避免裁切貓咪 */
+    .hero-image img {
+        max-height: none;
+        width: 100%;
+        height: auto;
+        border-radius: 20px;
+    }
+}
+/* ============================================ */
+/* ABOUT US｜關於我們區塊樣式開始 */
+/* ============================================ */
+
+/* 區塊基礎樣式 */
+.about-section {
+    background-color: #E99A45;
+    padding: 100px 0 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 波浪分隔線 */
+.wave-divider {
+    width: 100%;
+    height: 120px;
+    margin-bottom: 60px;
+}
+
+.wave-divider::before,
+.wave-divider::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 100 Q50 0 90 100 T100 100' fill='none' stroke='%23E99A45' stroke-width='2'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    opacity: 0.3;
+}
+
+.wave-divider::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 100 Q50 0 90 100 T100 100' fill='none' stroke='%2349352B' stroke-width='3'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    opacity: 0.4;
+    transform: translateY(-20px);
+}
+
+/* 區塊容器 */
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* 左側圖片區域 */
+.about-image-wrapper {
+    flex: 0 0 45%;
+    position: relative;
+    text-align: center;
+}
+
+.arch-frame {
+    width: 100%;
+    height: auto;
+    border-radius: 50% 50% 10% 10% / 60% 60% 40% 40%;
+    border: 8px solid #FFFFFF;
+    border-top: none;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(73, 53, 43, 0.3);
+    overflow: hidden;
+}
+
+.about-cat-img {
+    width: 100%;
+    height: auto;
+    border-radius: 50% 50% 10% 10% / 60% 60% 40% 40%;
+    display: block;
+}
+
+/* 裝飾貼紙 */
+.decorative-stamp {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    background: #FFFFFF;
+    padding: 15px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.paw-print {
+    font-size: 32px;
+}
+
+.heart-decoration {
+    font-size: 24px;
+    transform: rotate(-15deg);
+}
+
+/* 右側文字區域 */
+.about-text-wrapper {
+    flex: 1;
+    color: #49352B;
+}
+
+.about-subtitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.about-title {
+    font-size: 48px;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin: 0 0 12px 0;
+    line-height: 1.2;
+}
+
+.about-title-cn {
+    font-size: 28px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin: 0 0 30px 0;
+    line-height: 1.4;
+}
+
+.about-content-box {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.content-item {
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    border-left: 5px solid #FFFFFF;
+    backdrop-filter: blur(10px);
+}
+
+.content-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.content-item h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin: 0 0 12px 0;
+}
+
+.content-item p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+/* 按鈕樣式 */
+.btn-about {
+    display: inline-block;
+    padding: 16px 40px;
+    background-color: #FFFFFF;
+    color: #E99A45;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-about:hover {
+    background-color: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* 裝飾性爪印背景元素 */
+.about-section::before {
+    content: '🐾';
+    position: absolute;
+    top: 50px;
+    right: 10%;
+    font-size: 40px;
+    opacity: 0.25;
+    transform: rotate(15deg);
+}
+
+.about-section::after {
+    content: '❤️';
+    position: absolute;
+    bottom: 80px;
+    left: 8%;
+    font-size: 36px;
+    opacity: 0.25;
+    transform: rotate(-10deg);
+}
+
+/* ============================================ */
+/* 手機版響應式設計 */
+/* ============================================ */
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 80px 20px 60px;
+    }
+    
+    .about-content {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .about-image-wrapper {
+        flex: 0 0 100%;
+    }
+    
+    .arch-frame {
+        width: 85%;
+        margin: 0 auto;
+        height: 400px;
+    }
+    
+    .about-cat-img {
+        height: 100%;
+    }
+    
+    .decorative-stamp {
+        position: relative;
+        top: 0;
+        right: 0;
+        margin: -25px auto -15px;
+        display: inline-flex;
+        flex-direction: row;
+        gap: 10px;
+    }
+    
+    .about-subtitle {
+        font-size: 14px;
+    }
+    
+    .about-title {
+        font-size: 36px;
+    }
+    
+    .about-title-cn {
+        font-size: 22px;
+    }
+    
+    .about-content-box {
+        gap: 20px;
+    }
+    
+    .content-item {
+        padding: 20px;
+    }
+    
+    .content-item h3 {
+        font-size: 18px;
+    }
+    
+    .content-item p {
+        font-size: 14px;
+    }
+    
+    .btn-about {
+        width: 100%;
+        padding: 14px 30px;
+    }
+    
+    .about-section::before,
+    .about-section::after {
+        display: none;
+    }
+}
+
+/* 平板版調整 */
+@media (min-width: 769px) and (max-width: 992px) {
+    .about-content {
+        flex-wrap: wrap;
+    }
+    
+    .about-image-wrapper {
+        flex: 0 0 40%;
+        order: 2;
+    }
+    
+    .about-text-wrapper {
+        flex: 0 0 55%;
+        order: 1;
+        text-align: left;
+    }
+    
+    .about-subtitle {
+        font-size: 16px;
+    }
+    
+    .about-title {
+        font-size: 40px;
+    }
+    
+    .about-title-cn {
+        font-size: 26px;
+    }
+}
+/* ======================
+   ABOUT US 排版修正
+   ====================== */
+
+/* 避免導覽列遮住區塊 */
+.about-section {
+    scroll-margin-top: 70px;
+}
+
+/* 修正頂部波浪分隔線 */
+.about-section .wave-divider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 55px;
+    margin: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath fill='%23F7F0E4' d='M0 0H1440V50Q1320 100 1200 50T960 50T720 50T480 50T240 50T0 50Z'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+}
+
+/* 移除原本錯誤的波浪線 */
+.about-section .wave-divider::before,
+.about-section .wave-divider::after {
+    display: none;
+}
+
+/* 改為深咖啡文字，提高閱讀辨識度 */
+.about-section .about-subtitle,
+.about-section .about-title,
+.about-section .about-title-cn,
+.about-section .content-item h3,
+.about-section .content-item p {
+    color: #49352B;
+}
+
+/* 奶油白半透明內容卡片 */
+.about-section .content-item {
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+/* 按鈕文字顏色 */
+.about-section .btn-about {
+    color: #49352B;
+}
+
+/* 手機及平板版修正 */
+@media (max-width: 991.98px) {
+
+    .about-section .about-content {
+        flex-direction: column;
+        flex-wrap: nowrap;
+        gap: 30px;
+    }
+
+    .about-section .about-image-wrapper {
+        width: 100%;
+        max-width: 420px;
+        flex: auto;
+        order: 0;
+    }
+
+    .about-section .about-text-wrapper {
+        width: 100%;
+        flex: auto;
+        order: 1;
+        text-align: center;
+    }
+
+    .about-section .arch-frame {
+        width: 100%;
+        height: auto;
+    }
+
+    .about-section .about-cat-img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about-section .content-item {
+        text-align: left;
+    }
+}
+
+/* ============================================ */
+/* ABOUT US｜關於我們區塊樣式結束 */
+/* ============================================ */

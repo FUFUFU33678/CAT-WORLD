@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <!-- 設定 UTF-8 編碼，支援繁體中文 -->
+    <meta charset="UTF-8">
+    <!-- 設定視圖內容為寬度優化，確保手機版顯示正常 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 頁面標題 -->
+    <title>CAT WORLD｜喵星人研究所</title>
+    
+    <!-- Bootstrap 5 CSS CDN（網際網路版） -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- 自訂樣式表 -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!--
+    ========================================
+    導覽列 (Navbar)
+    ========================================
+    -->
+    <!-- 導覽列容器，使用 Bootstrap 的 Navbar 組件 -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <!-- 網站 Logo 文字 -->
+            <a class="navbar-brand fw-bold" href="#">
+                CAT WORLD
+            </a>
+            
+            <!-- 漢堡選單按鈕（手機版） -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="展開選單">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- 選單內容容器，在手機版時會展開 -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <!-- 導航連結列表 -->
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <!-- 首頁 -->
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">首頁</a>
+                    </li>
+                    <!-- 關於我們 -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">關於我們</a>
+                    </li>
+                    <!-- 品種與毛色 -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">品種與毛色</a>
+                    </li>
+                    <!-- 貓咪知識 -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">貓咪知識</a>
+                    </li>
+                    <!-- 飼養指南 -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">飼養指南</a>
+                    </li>
+                    <!-- 精選文章 -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">精選文章</a>
+                    </li>
+                </ul>
+                <!-- 右側空白空間，用於置入其他內容 -->
+                <div class="d-flex">
+                    <!-- 未來可加入搜尋框或其他功能 -->
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!--
+    ========================================
+    主視覺區域 (Hero Section)
+    ========================================
+    -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- 左側：文字內容 -->
+                <div class="col-lg-7 col-12">
+                    <div class="hero-content">
+                        <!-- 大標題（主標題） -->
+                        <h1 class="display-3 fw-bold mb-4">
+                            WELCOME TO THE <span class="text-accent">CAT WORLD</span>
+                        </h1>
+                        <!-- 副標題 -->
+                        <h2 class="h2 mb-4">喵星人研究所</h2>
+                        <!-- 描述文字 -->
+                        <p class="lead mb-5">
+                            探索喵星人的秘密，認識每一隻獨一無二的貓咪。
+                        </p>
+                        <!-- 按鈕 -->
+                        <a href="#about" class="btn btn-primary btn-lg px-5 py-3">
+                            探索喵星世界
+                        </a>
+                    </div>
+                </div>
+                <!-- 右側：圖片 -->
+                <div class="col-lg-5 col-12">
+                    <div class="hero-image">
+                        <!-- 使用自訂圖片：images/hero-cat.png -->
+                        <img src="images/hero-cat.png" alt="貓咪主視覺圖" class="img-fluid rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ============================================ -->
+<!-- ABOUT US｜關於我們區塊開始 -->
+<!-- ============================================ -->
+<section id="about" class="about-section">
+    <div class="container">
+        <!-- 波浪分隔線 -->
+        <div class="wave-divider"></div>
+        
+        <div class="about-content">
+            <!-- 左側：貓咪照片 -->
+            <div class="about-image-wrapper">
+                <div class="arch-frame">
+                    <img src="images/about-cat.png" alt="可愛的貓咪朋友" class="about-cat-img">
+                </div>
+                <div class="decorative-stamp">
+                    <span class="paw-print">🐾</span>
+                    <span class="heart-decoration">❤️</span>
+                </div>
+            </div>
+            
+            <!-- 右側：文字內容 -->
+            <div class="about-text-wrapper">
+                <div class="about-subtitle">01 / OUR STORY</div>
+                <h2 class="about-title">ABOUT US.</h2>
+                <p class="about-title-cn">因為喜歡，所以更想了解。</p>
+                
+                <div class="about-content-box">
+                    <div class="content-item">
+                        <div class="content-icon">🐱</div>
+                        <h3>創作動機</h3>
+                        <p>因為自己飼養了四隻貓咪，也經常在網路上看見因缺乏正確飼養知識而造成的憾事，因此希望透過本網站，為喜歡貓咪卻不知道如何開始的人們，提供一個方便且容易理解的知識查詢平台。</p>
+                    </div>
+                    
+                    <div class="content-item">
+                        <div class="content-icon">💡</div>
+                        <h3>網站理念</h3>
+                        <p>本網站透過圖片、文字及互動方式，介紹貓咪品種、生活習性、行為特徵與飼養知識，打造兼具教育性與趣味性的網站，讓使用者輕鬆認識貓咪，並建立正確的飼養觀念。</p>
+                    </div>
+                </div>
+                
+                <a href="#breeds" class="btn-about">認識喵星人</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ============================================ -->
+<!-- ABOUT US｜關於我們區塊結束 -->
+<!-- ============================================ -->
+
+    <!-- Bootstrap 5 JavaScript CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- 自訂 JavaScript -->
+    <script src="/js/main.js"></script>
+    <script src="/js/animation.js"></script>
+</body>
+</html>
