@@ -6,7 +6,7 @@
     <!-- 設定視圖內容為寬度優化，確保手機版顯示正常 -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- 頁面標題 -->
-    <title>CAT WORLD｜喵星人研究所</title>
+    <title>CAT WORLD｜喵喵研究所</title>
     
     <!-- Bootstrap 5 CSS CDN（網際網路版） -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -47,7 +47,7 @@
                     </li>
                     <!-- 品種與毛色 -->
                     <li class="nav-item">
-                        <a class="nav-link" href="#">品種與毛色</a>
+                        <a class="nav-link" href="#breeds">品種與毛色</a>
                     </li>
                     <!-- 貓咪知識 -->
                     <li class="nav-item">
@@ -86,10 +86,10 @@
                             WELCOME TO THE <span class="text-accent">CAT WORLD</span>
                         </h1>
                         <!-- 副標題 -->
-                        <h2 class="h2 mb-4">喵星人研究所</h2>
+                        <h2 class="h2 mb-4">喵喵研究所</h2>
                         <!-- 描述文字 -->
                         <p class="lead mb-5">
-                            探索喵星人的秘密，認識每一隻獨一無二的貓咪。
+                            探索喵喵的秘密，認識每一隻獨一無二的貓咪。
                         </p>
                         <!-- 按鈕 -->
                         <a href="#about" class="btn btn-primary btn-lg px-5 py-3">
@@ -147,7 +147,7 @@
                     </div>
                 </div>
                 
-                <a href="#breeds" class="btn-about">認識喵星人</a>
+                <a href="#breeds" class="btn-about">認識喵喵</a>
             </div>
         </div>
     </div>
@@ -156,11 +156,260 @@
 <!-- ABOUT US｜關於我們區塊結束 -->
 <!-- ============================================ -->
 
+<!-- ============================================
+     CAT BREEDS 區塊 - 貓咪品種與毛色
+     section id: breeds
+     ============================================ -->
+<section id="breeds" class="breeds-section">
+  <!-- 背景設定 -->
+  <div class="breeds-bg"></div>
+  
+  <!-- 區塊標題區域 -->
+  <div class="container">
+    <div class="breeds-header">
+      <p class="breeds-subtitle">02 / MEET OUR CATS</p>
+      <h2 class="breeds-title-main">MEET THE CATS.</h2>
+      <p class="breeds-title-sub">貓咪品種與毛色</p>
+      <p class="breeds-intro">每一隻貓咪，都有獨一無二的魅力。</p>
+    </div>
+  </div>
+  
+  <!-- 分類篩選按鈕 -->
+  <div class="container mb-5">
+    <div class="breeds-filter">
+      <button class="breeds-filter-btn btn-accordion active" data-filter="all">全部</button>
+      <button class="breeds-filter-btn btn-accordion" data-filter="breed">品種</button>
+      <button class="breeds-filter-btn btn-accordion" data-filter="color">毛色</button>
+      <button class="breeds-filter-btn btn-accordion" data-filter="mixed">混種</button>
+    </div>
+  </div>
+  
+  <!-- 貓咪卡片容器（Bootstrap Grid RWD） -->
+  <div class="container mb-5">
+    <div class="row row-breeds">
+      <!-- 卡片 1：英國短毛貓 British Shorthair -->
+      <div class="col-md-6 col-lg-3 col-xl-3 col-12 mb-4 mb-lg-0" data-category="breed">
+        <div class="breeds-card card" data-category="breed">
+          <div class="breeds-card-img">
+            <img src="images/british-shorthair.png" alt="英國短毛貓 British Shorthair">
+            <div class="breeds-card-overlay">
+              <span class="breeds-card-type">品種</span>
+            </div>
+          </div>
+          <div class="breeds-card-content">
+            <h4 class="breeds-card-title">
+              <span class="breeds-cat-name-zh">英國短毛貓</span>
+              <span class="breeds-cat-name-en">British Shorthair</span>
+            </h4>
+            <p class="breeds-card-desc">
+              具有圓潤的臉型、結實的體格與濃密的短毛，常見個性較為沉穩，但仍因個體而異。
+            </p>
+            <button type="button" class="breeds-card-btn"
+    data-bs-toggle="modal"
+    data-bs-target="#catDetailModal"
+    data-cat="british">
+    認識更多
+</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 卡片 2：布偶貓 Ragdoll -->
+      <div class="col-md-6 col-lg-3 col-xl-3 col-12 mb-4 mb-lg-0" data-category="breed">
+        <div class="breeds-card card" data-category="breed">
+          <div class="breeds-card-img">
+            <img src="images/ragdoll.png" alt="布偶貓 Ragdoll">
+            <div class="breeds-card-overlay">
+              <span class="breeds-card-type">品種</span>
+            </div>
+          </div>
+          <div class="breeds-card-content">
+            <h4 class="breeds-card-title">
+              <span class="breeds-cat-name-zh">布偶貓</span>
+              <span class="breeds-cat-name-en">Ragdoll</span>
+            </h4>
+            <p class="breeds-card-desc">
+              擁有藍色眼睛、柔軟的半長毛與色點花紋，許多布偶貓具有親人的特質。
+            </p>
+            <button type="button" class="breeds-card-btn"
+    data-bs-toggle="modal"
+    data-bs-target="#catDetailModal"
+    data-cat="ragdoll">
+    認識更多
+</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 卡片 3：橘貓 Orange Cat -->
+      <div class="col-md-6 col-lg-3 col-xl-3 col-12 mb-4 mb-lg-0" data-category="color">
+        <div class="breeds-card card" data-category="color">
+          <div class="breeds-card-img">
+            <img src="images/orange-cat.png" alt="橘貓 Orange Cat">
+            <div class="breeds-card-overlay">
+              <span class="breeds-card-type">毛色</span>
+            </div>
+          </div>
+          <div class="breeds-card-content">
+            <h4 class="breeds-card-title">
+              <span class="breeds-cat-name-zh">橘貓</span>
+              <span class="breeds-cat-name-en">Orange Cat</span>
+            </h4>
+            <p class="breeds-card-desc">
+              橘貓並非獨立品種，而是具有橘色毛髮的貓咪，常見虎斑花紋，個性不由毛色決定，通常比較胖。
+            </p>
+            <button type="button" class="breeds-card-btn"
+    data-bs-toggle="modal"
+    data-bs-target="#catDetailModal"
+    data-cat="orange">
+    認識更多
+</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 卡片 4：米克斯 Mixed Breed -->
+      <div class="col-md-6 col-lg-3 col-xl-3 col-12 mb-4 mb-lg-0" data-category="mixed">
+        <div class="breeds-card card" data-category="mixed">
+          <div class="breeds-card-img">
+            <img src="images/mixed-cat.png" alt="米克斯 Mixed Breed">
+            <div class="breeds-card-overlay">
+              <span class="breeds-card-type">混種</span>
+            </div>
+          </div>
+          <div class="breeds-card-content">
+            <h4 class="breeds-card-title">
+              <span class="breeds-cat-name-zh">米克斯</span>
+              <span class="breeds-cat-name-en">Mixed Breed</span>
+            </h4>
+            <p class="breeds-card-desc">
+              通常指非特定純種血統的貓咪，擁有多樣的外型、毛色及花紋，每一隻都有不同的個性。
+            </p>
+            <button type="button" class="breeds-card-btn"
+    data-bs-toggle="modal"
+    data-bs-target="#catDetailModal"
+    data-cat="mixed">
+    認識更多
+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================
+     貓咪詳細介紹 Modal 視窗
+     ======================================== -->
+
+<div class="modal fade" id="catDetailModal"
+     tabindex="-1"
+     aria-labelledby="catDetailModalLabel"
+     aria-hidden="true">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+
+        <div class="modal-content">
+
+            <!-- 視窗標題 -->
+            <div class="modal-header">
+
+                <h2 class="modal-title fs-4" id="catDetailModalLabel">
+                    貓咪詳細介紹
+                </h2>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="關閉">
+                </button>
+
+            </div>
+
+            <!-- 視窗主要內容 -->
+            <div class="modal-body">
+
+                <div class="row g-4">
+
+                    <!-- 左側：貓咪圖片 -->
+                    <div class="col-md-5 col-12">
+
+                        <div class="modal-cat-image">
+                            <img id="modalCatImage"
+                                 src="images/british-shorthair.png"
+                                 alt="貓咪照片"
+                                 class="img-fluid">
+                        </div>
+
+                    </div>
+
+                    <!-- 右側：貓咪詳細資料 -->
+                    <div class="col-md-7 col-12">
+
+                        <div class="modal-cat-info">
+
+                            <!-- 貓咪類型 -->
+                            <span id="modalCatType"></span>
+
+                            <!-- 中英文名稱 -->
+                            <h3 id="modalCatChinese"></h3>
+                            <p id="modalCatEnglish"></p>
+
+                            <!-- 外型特徵 -->
+                            <div class="modal-cat-section">
+                                <h4>外型特徵</h4>
+                                <p id="modalDescriptionShape"></p>
+                            </div>
+
+                            <!-- 常見性格 -->
+                            <div class="modal-cat-section">
+                                <h4>常見性格</h4>
+                                <p id="modalDescriptionPersonality"></p>
+                            </div>
+
+                            <!-- 常見毛色 -->
+                            <div class="modal-cat-section">
+                                <h4>常見毛色</h4>
+                                <p id="modalDescriptionColor"></p>
+                            </div>
+
+                            <!-- 照顧重點 -->
+                            <div class="modal-cat-section">
+                                <h4>照顧重點</h4>
+                                <p id="modalDescriptionCare"></p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- 視窗底部 -->
+            <div class="modal-footer">
+
+                <button type="button"
+                    class="modal-cat-close"
+                    data-bs-dismiss="modal">
+                    關閉介紹
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- 貓咪詳細介紹 Modal 結束 -->
+
     <!-- Bootstrap 5 JavaScript CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     
     <!-- 自訂 JavaScript -->
-    <script src="/js/main.js"></script>
-    <script src="/js/animation.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
 </body>
 </html>

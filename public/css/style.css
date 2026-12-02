@@ -771,3 +771,527 @@ body {
 /* ============================================ */
 /* ABOUT US｜關於我們區塊樣式結束 */
 /* ============================================ */
+/* ============================================
+   CAT BREEDS 區塊樣式
+   使用類別前綴: breeds-
+   ============================================ */
+
+/* 基礎設定 - 背景與留白 */
+.breeds-section {
+  background-color: #F7F0E4; /* 奶油白背景 */
+  color: #49352B; /* 深咖啡文字 */
+  padding: 80px 0; /* 區塊上下留白 */
+  position: relative;
+  scroll-margin-top: 70px; /* 避免固定導覽列遮擋 */
+}
+
+/* 背景層設定 */
+.breeds-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #F7F0E4;
+  z-index: -1;
+}
+
+/* ============================================
+   區塊標題設定
+   ============================================ */
+
+/* 小標題 (02 / MEET OUR CATS) */
+.breeds-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #E99A45; /* 活力橘 */
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* 英文大標題 */
+.breeds-title-main {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* 中文標題 */
+.breeds-title-sub {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* 介紹文字 */
+.breeds-intro {
+  font-size: 1rem;
+  color: #6B5238; /* 稍深的咖啡色 */
+  text-align: center;
+  font-style: italic;
+}
+
+/* ============================================
+   分類篩選按鈕設定
+   ============================================ */
+
+.breeds-filter {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.breeds-filter-btn {
+  padding: 10px 24px;
+  border: 2px solid #E99A45; /* 活力橘邊框 */
+  background-color: transparent;
+  color: #E99A45;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px; /* 膠囊圓角造型 */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* 按鈕選中狀態 */
+.breeds-filter-btn.active {
+  background-color: #49352B; /* 深咖啡背景 */
+  color: #FFFFFF; /* 白色文字 */
+}
+
+/* 按鈕懸停效果 */
+.breeds-filter-btn:hover:not(.active) {
+  background-color: #E99A45;
+  color: #FFFFFF;
+}
+
+/* ============================================
+   貓咪卡片設定
+   ============================================ */
+
+/* 卡片容器 */
+.breeds-card {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(73, 53, 43, 0.08); /* 柔和陰影 */
+  height: 100%; /* 統一高度 */
+  transition: all 0.4s ease; /* 懸停動畫過渡 */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 卡片懸停效果 - 浮起 */
+.breeds-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 40px rgba(73, 53, 43, 0.15);
+}
+
+/* ============================================
+   圖片設定 (4:3 比例)
+   ============================================ */
+
+.breeds-card-img {
+  position: relative;
+  width: 100%;
+  height: 0; /* 高度設為 0，由圖片設定 */
+  padding-bottom: 75%; /* 4:3 比例 = 100/75 = 1.33 */
+  overflow: hidden;
+}
+
+.breeds-card-img img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 圖片填滿且變形最小 */
+  transition: transform 0.5s ease; /* 圖片放大過渡 */
+}
+
+/* 卡片懸停時圖片放大 */
+.breeds-card:hover .breeds-card-img img {
+  transform: scale(1.1);
+}
+
+/* 類型標籤 - 左上角 */
+.breeds-card-type {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: rgba(233, 154, 69, 0.95); /* 活力橘半透明 */
+  color: #FFFFFF;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  z-index: 2;
+}
+
+/* ============================================
+   卡片內容區域設定
+   ============================================ */
+
+.breeds-card-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* 讓內容區域佔滿剩餘空間 */
+}
+
+/* 卡片標題 */
+.breeds-card-title {
+  margin-bottom: 12px;
+}
+
+.breeds-cat-name-zh {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #49352B;
+}
+
+.breeds-cat-name-en {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #E99A45; /* 活力橘 */
+}
+
+/* 卡片介紹文字 */
+.breeds-card-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #6B5238; /* 稍深的咖啡色 */
+  margin-bottom: 20px;
+  flex-grow: 1; /* 讓按鈕固定於底部 */
+}
+
+/* ============================================
+   認識更多按鈕設定
+   ============================================ */
+
+.breeds-card-btn {
+  width: 100%;
+  padding: 12px 20px;
+  border: 2px solid #E99A45;
+  background-color: transparent;
+  color: #E99A45;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* 按鈕選中/懸停效果 */
+.breeds-card-btn:hover {
+  background-color: #E99A45;
+  color: #FFFFFF;
+}
+
+/* ============================================
+   響應式設定 (Bootstrap Grid 保留)
+   ============================================ */
+
+/* 手機版 - 一欄 */
+.breeds-card {
+  margin-bottom: 30px; /* 手機版間距 */
+}
+
+/* 平板版 - 兩欄 */
+@media (min-width: 768px) {
+  .breeds-card {
+    margin-bottom: 30px;
+  }
+}
+
+/* 桌面版 - 四欄 */
+@media (min-width: 992px) {
+  .breeds-card {
+    margin-bottom: 30px;
+  }
+}
+
+/* 大螢幕 - 四欄更緊密 */
+@media (min-width: 1200px) {
+  .breeds-card {
+    margin-bottom: 30px;
+  }
+}
+
+/* ============================================
+   其他輔助設定
+   ============================================ */
+
+/* 卡片內容區域最小高度，避免過短 */
+.breeds-card-content {
+  min-height: 180px;
+}
+
+/* 標題最大宽度限制 */
+.breeds-title-main {
+  max-width: 800px;
+}
+
+.breeds-title-sub {
+  max-width: 700px;
+}
+
+.breeds-intro {
+  max-width: 600px;
+}
+
+/* 按鈕最小高度，避免按鈕過小 */
+.breeds-card-btn {
+  min-height: 48px;
+}
+
+/* 類型標籤最小尺寸 */
+.breeds-card-type {
+  min-width: 80px;
+  min-height: 30px;
+  display: flex;
+  align-items: center;
+}
+/* ==================================
+   CAT BREEDS 排版優化
+   ================================== */
+
+/* 標題置中 */
+.breeds-section .breeds-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.breeds-section .breeds-title-main,
+.breeds-section .breeds-title-sub,
+.breeds-section .breeds-intro {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 修正文字辨識度 */
+.breeds-section .breeds-subtitle,
+.breeds-section .breeds-cat-name-en {
+    color: #98602B;
+}
+
+/* 統一卡片間距 */
+.breeds-section .row-breeds {
+    row-gap: 24px;
+}
+
+.breeds-section .breeds-card {
+    margin-bottom: 0;
+    border: none;
+}
+
+/* 統一圖片比例 */
+.breeds-section .breeds-card-img {
+    aspect-ratio: 4 / 3;
+    height: auto;
+    padding-bottom: 0;
+}
+
+/* 類型標籤 */
+.breeds-section .breeds-card-type {
+    color: #49352B;
+    justify-content: center;
+}
+
+/* 按鈕文字顏色 */
+.breeds-section .breeds-filter-btn,
+.breeds-section .breeds-card-btn {
+    color: #49352B;
+}
+
+.breeds-section .breeds-filter-btn.active {
+    background-color: #49352B;
+    border-color: #49352B;
+    color: #FFFFFF;
+}
+
+.breeds-section .breeds-card-btn:hover,
+.breeds-section .breeds-filter-btn:hover:not(.active) {
+    color: #49352B;
+}
+
+/* 手機版排版 */
+@media (max-width: 576px) {
+
+    .breeds-section {
+        padding: 60px 12px;
+    }
+
+    .breeds-section .breeds-title-main {
+        font-size: 2.4rem;
+    }
+
+    .breeds-section .breeds-title-sub {
+        font-size: 1.6rem;
+    }
+
+    .breeds-section .breeds-filter {
+        gap: 8px;
+    }
+
+    .breeds-section .breeds-filter-btn {
+        padding: 8px 18px;
+    }
+}
+/* CAT BREEDS 貓咪圖片比例修正 */
+
+.breeds-section .breeds-card-img {
+    aspect-ratio: 3 / 4;
+    height: auto;
+    padding-bottom: 0;
+    background-color: #F5F2EE;
+}
+
+/* 完整顯示貓咪，不裁切頭部 */
+.breeds-section .breeds-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* 減少滑鼠懸停時的放大程度 */
+.breeds-section .breeds-card:hover .breeds-card-img img {
+    transform: scale(1.02);
+}
+/* ========================================
+   貓咪詳細介紹 Modal 視窗樣式
+   ======================================== */
+
+/* 視窗整體外觀 */
+#catDetailModal .modal-content {
+    background-color: #F7F0E4;
+    color: #49352B;
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+/* 視窗標題區 */
+#catDetailModal .modal-header {
+    padding: 20px 28px;
+    border-bottom: 1px solid #E2D5C3;
+}
+
+/* 視窗內容 */
+#catDetailModal .modal-body {
+    padding: 28px;
+}
+
+/* 貓咪圖片容器 */
+#catDetailModal .modal-cat-image {
+    background-color: #F5F2EE;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* 完整顯示貓咪照片 */
+#catDetailModal .modal-cat-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* 類型標籤 */
+#modalCatType {
+    display: inline-block;
+    background-color: #E99A45;
+    color: #49352B;
+    padding: 6px 18px;
+    border-radius: 50px;
+    margin-bottom: 14px;
+    font-weight: bold;
+}
+
+/* 中文名稱 */
+#modalCatChinese {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+/* 英文名稱 */
+#modalCatEnglish {
+    color: #98602B;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* 詳細介紹卡片 */
+#catDetailModal .modal-cat-section {
+    background-color: #FFFFFF;
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+/* 介紹小標題 */
+#catDetailModal .modal-cat-section h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #98602B;
+    margin-bottom: 8px;
+}
+
+/* 介紹內文 */
+#catDetailModal .modal-cat-section p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* 視窗底部 */
+#catDetailModal .modal-footer {
+    border: none;
+    padding: 16px 28px;
+}
+
+/* 關閉按鈕 */
+#catDetailModal .modal-cat-close {
+    background-color: #E99A45;
+    color: #49352B;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#catDetailModal .modal-cat-close:hover {
+    background-color: #D48536;
+}
+
+/* 手機版排版 */
+@media (max-width: 767px) {
+
+    #catDetailModal .modal-body {
+        padding: 20px;
+    }
+
+    #catDetailModal .modal-cat-image {
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
+    #catDetailModal .modal-cat-close {
+        width: 100%;
+    }
+}
